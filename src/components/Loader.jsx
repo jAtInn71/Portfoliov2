@@ -82,7 +82,7 @@ const Loader = ({
         </div>
       </div>
 
-      <style jsx>{`
+      <style>{`
         .loader-root {
           transition: opacity 360ms ease, transform 360ms ease;
           opacity: 1;
