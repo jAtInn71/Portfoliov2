@@ -5,7 +5,7 @@ services:
     runtime: node
     rootDir: backend_sport
     plan: free
-    buildCommand: bash ../build.sh
+    buildCommand: npm install
     startCommand: npm start
     envVars:
       - key: NODE_ENV
