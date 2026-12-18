@@ -9,15 +9,25 @@ const stats = [
   { n: "10", l: "domains" },
 ];
 
+// The lit background keeps going this many px below the hero, fading to nothing,
+// so the bright band at the bottom melts into the next section instead of ending on a hard edge.
+const BLEED = 160;
+const FADE_MASK = `linear-gradient(to bottom, #000 calc(100% - ${BLEED}px), rgba(0,0,0,0.55) calc(100% - ${BLEED * 0.62}px), rgba(0,0,0,0.2) calc(100% - ${BLEED * 0.3}px), transparent 100%)`;
+
 const Home = () => (
-  <div className="relative min-h-screen flex flex-col overflow-hidden" style={{ background: "var(--bg)" }}>
-    <img
-      src={photo}
-      alt=""
+  <div className="relative min-h-screen flex flex-col overflow-x-clip" style={{ background: "var(--bg)" }}>
+    <div
       aria-hidden="true"
-      className="absolute inset-0 w-full h-full object-cover"
-      style={{ filter: "var(--hero-img-filter)", opacity: "var(--hero-img-opacity)", transform: "scale(1.15)" }}
-    />
+      className="pointer-events-none absolute inset-x-0 top-0 overflow-hidden"
+      style={{ bottom: -BLEED, WebkitMaskImage: FADE_MASK, maskImage: FADE_MASK }}
+    >
+      <img
+        src={photo}
+        alt=""
+        className="absolute inset-0 w-full h-full object-cover"
+        style={{ filter: "var(--hero-img-filter)", opacity: "var(--hero-img-opacity)", transform: "scale(1.15)" }}
+      />
+    </div>
     <div className="glow" style={{ width: 520, height: 520, left: -180, bottom: 20 }} />
     <div className="glow" style={{ width: 460, height: 460, right: -160, top: "30%" }} />
     <span className="sq hidden sm:block" style={{ width: 14, height: 14, left: "21%", top: "24%" }} />

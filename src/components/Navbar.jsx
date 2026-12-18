@@ -8,6 +8,7 @@ const items = [
   { id: "experience", label: "Experience" },
   { id: "skills", label: "Skills" },
   { id: "projects", label: "Projects" },
+  { id: "certificates", label: "Certificates" },
   { id: "contact", label: "Contact" },
 ];
 
@@ -60,7 +61,7 @@ const Navbar = () => {
           </span>
         </a>
 
-        <ul className="hidden md:flex items-center gap-8 list-none m-0 p-0">
+        <ul className="hidden md:flex items-center gap-6 lg:gap-8 list-none m-0 p-0">
           {items.map(({ id, label }) => (
             <li key={id}>
               <a
