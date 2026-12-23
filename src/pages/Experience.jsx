@@ -12,8 +12,9 @@ const jobs = [
       "Built REST APIs for CRM customers, sales pipelines, markup tiers, orders and payments, plus automated email workflows (status mails, unpaid-order reminders) and per-store llms.txt for AI search.",
       "Hardened the platform with audit logs, login-attempt tracking, strict CORS, JWT and role-based permissions with tenant scoping, and row-level locking that removed deadlocks and race conditions.",
       "Built print-ready PDF generation with custom fonts and an event-driven outbox feeding order-line events to production. Every change ships with database migrations and pytest tests.",
+      "Built storefront and back-office screens in graphx-frontend (Next.js, React, TypeScript): design studio, templates, cart and checkout, SEO and production scheduling.",
     ],
-    tech: ["Python", "FastAPI", "SQLAlchemy 2 (async)", "Pydantic v2", "PostgreSQL 15", "Redis", "JWT/RBAC", "pytest", "AWS S3"],
+    tech: ["Python", "FastAPI", "SQLAlchemy 2 (async)", "Pydantic v2", "PostgreSQL 15", "Redis", "JWT/RBAC", "pytest", "AWS S3", "Next.js", "React", "TypeScript"],
   },
   {
     role: "AI Automation Intern",
