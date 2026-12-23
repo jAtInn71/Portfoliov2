@@ -56,7 +56,7 @@ const projects = [
     tag: "Personal",
     desc: "Responsive portfolio with scroll animations and a working contact form backed by a Node mailer.",
     tech: ["React", "Vite", "TailwindCSS", "Node.js"],
-    live: "https://port-12.vercel.app/",
+    live: "https://portfoliov2-sigma-plum.vercel.app/",
   },
 ];
 
