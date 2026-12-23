@@ -21,6 +21,13 @@ const projects = [
   },
   {
     n: "03",
+    title: "AirControl AI",
+    tag: "Personal",
+    desc: "Webcam app that controls volume and mouse with hand gestures and types ASL finger-spelled letters, using per-user calibration and a nearest-neighbour classifier.",
+    tech: ["Python", "OpenCV", "MediaPipe", "FastAPI", "WebSockets", "React", "TypeScript", "PostgreSQL", "Docker"],
+  },
+  {
+    n: "04",
     title: "Restaurant management system",
     tag: "Personal",
     desc: "Role-based app with customer, manager and owner dashboards for menus, orders and real-time updates.",
@@ -28,7 +35,7 @@ const projects = [
     code: GITHUB,
   },
   {
-    n: "04",
+    n: "05",
     title: "AI resume scanner",
     tag: "Personal",
     desc: "NLP tool that scores resumes against a job description to estimate ATS fit.",
@@ -36,7 +43,7 @@ const projects = [
     code: GITHUB,
   },
   {
-    n: "05",
+    n: "06",
     title: "IEEE SOU SB website",
     tag: "Community · IEEE",
     desc: "Website for the IEEE Silver Oak University Student Branch, built and maintained as part of my webmaster role.",
@@ -44,7 +51,7 @@ const projects = [
     live: "https://ieee-sou-sb-17.vercel.app/",
   },
   {
-    n: "06",
+    n: "07",
     title: "Portfolio website",
     tag: "Personal",
     desc: "Responsive portfolio with scroll animations and a working contact form backed by a Node mailer.",
@@ -68,7 +75,7 @@ const Projects = () => (
 
       <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-5">
         {projects.map((p, i) => (
-          <Reveal key={p.n} delay={i % 2 ? 1 : 0} className="card flex flex-col">
+          <Reveal key={p.n} delay={i % 2 ? 1 : 0} className="card flex flex-col md:last:odd:col-span-2">
             <div className="flex items-start justify-between gap-4">
               <span style={{ fontFamily: "var(--display)", fontSize: 40, fontWeight: 700, color: "var(--blue)", lineHeight: 1 }}>
                 {p.n}
