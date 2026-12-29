@@ -5,7 +5,7 @@ const jobs = [
   {
     role: "AI Automation Engineer",
     org: "PrintDeed",
-    when: "Sep 2026 – Present",
+    when: "Jun 2026 – Present",
     place: "Ahmedabad, Gujarat",
     points: [
       "Core contributor to graphx-backend, the multi-tenant FastAPI backend of the GraphX print e-commerce suite: 10 domains, 100+ PostgreSQL tables, 430+ commits across 6 modules.",
@@ -19,7 +19,7 @@ const jobs = [
   {
     role: "AI Automation Intern",
     org: "PrintDeed",
-    when: "Mar 2026 – Aug 2026",
+    when: "Mar 2026 – May 2026",
     place: "Ahmedabad, Gujarat",
     points: [
       "Shipped a production AI voice support chatbot on customized Chatwoot: an ElevenLabs Conversational AI agent for real-time WebRTC voice calls, with auto-posted transcripts and a per-inbox Voice Agent panel.",

@@ -6,7 +6,7 @@ import photo from "../assets/jatin-intro.jpg";
 const About = () => (
   <div className="section section-dark">
     <div className="glow" style={{ width: 460, height: 460, left: -200, bottom: -120 }} />
-    <div className="section-inner grid grid-cols-1 md:grid-cols-[minmax(0,380px)_1fr] gap-14 items-center">
+    <div className="section-inner grid grid-cols-1 md:grid-cols-[minmax(0,280px)_1fr] lg:grid-cols-[minmax(0,380px)_1fr] gap-14 md:gap-10 lg:gap-14 items-center">
       <Reveal className="relative mx-auto w-full max-w-[400px]">
         <span className="sq" style={{ width: 18, height: 18, left: -9, top: -9 }} />
         <span className="sq" style={{ width: 18, height: 18, right: -9, bottom: -9 }} />

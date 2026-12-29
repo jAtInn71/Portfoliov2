@@ -31,8 +31,8 @@ const projects = [
     title: "Restaurant management system",
     tag: "Personal",
     desc: "Role-based app with customer, manager and owner dashboards for menus, orders and real-time updates.",
-    tech: ["React", "TailwindCSS", "Firebase", "Supabase"],
-    code: GITHUB,
+    tech: ["Next.js", "React", "TypeScript", "PostgreSQL", "Drizzle ORM", "Auth.js", "TailwindCSS", "Razorpay", "Docker"],
+    code: `${GITHUB}/Restorant-menegment`,
   },
   {
     n: "05",

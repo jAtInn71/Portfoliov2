@@ -16,7 +16,7 @@ const Closing = () => (
     <span className="sq" style={{ width: 20, height: 20, left: "6%", top: 60 }} />
 
     <div
-      className="absolute bottom-0 right-0 h-[88%] sm:h-full pointer-events-none"
+      className="absolute bottom-0 right-0 h-[88%] sm:h-[80%] lg:h-full pointer-events-none"
       style={{ zIndex: 2, WebkitMaskImage: "linear-gradient(to right, transparent 0%, #000 60%)", maskImage: "linear-gradient(to right, transparent 0%, #000 60%)" }}
     >
       <div

@@ -1,6 +1,7 @@
 import React from "react";
 import { Code2, Server, LayoutTemplate, Bot, Database, Cloud } from "lucide-react";
 import Reveal from "../components/Reveal";
+import Stack3D from "../components/Stack3D";
 
 const groups = [
   { icon: Code2, title: "Languages", items: ["C", "C++", "Java (core)", "Python (Pandas, NumPy)", "JavaScript", "TypeScript", "SQL"] },
@@ -15,13 +16,18 @@ const Skills = () => (
   <div className="section section-dark">
     <div className="glow" style={{ width: 440, height: 440, left: -200, top: 60 }} />
     <div className="section-inner">
-      <Reveal>
-        <p className="eyebrow">Skills</p>
-        <h2 className="h-title">
-          Tools I <span className="thin">work with</span>
-        </h2>
-        <p className="lead">Python-first on the backend, comfortable across the stack, and practical about automation.</p>
-      </Reveal>
+      <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-8">
+        <Reveal>
+          <p className="eyebrow">Skills</p>
+          <h2 className="h-title">
+            Tools I <span className="thin">work with</span>
+          </h2>
+          <p className="lead">Python-first on the backend, comfortable across the stack, and practical about automation.</p>
+        </Reveal>
+        <Reveal delay={1} className="shrink-0 self-center">
+          <Stack3D />
+        </Reveal>
+      </div>
 
       <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
         {groups.map(({ icon: Icon, title, items }, i) => (

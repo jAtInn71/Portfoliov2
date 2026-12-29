@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import { Award, ArrowUpRight, X } from "lucide-react";
 import Reveal from "../components/Reveal";
+import ieeeExecutive from "../assets/ieee-executive-2025.jpg";
 
 const certificates = [
   {
@@ -37,11 +38,11 @@ const certificates = [
   },
   {
     id: 5,
-    title: "IEEE Core Committee Member",
-    issuer: "IEEE Student Branch",
-    date: "2024",
-    description: "Leadership development and professional skills for IEEE student members.",
-    image: null,
+    title: "IEEE Executive Committee Member",
+    issuer: "IEEE Silver Oak University Student Branch",
+    date: "2025",
+    description: "Recognized for initiative and leadership as Webmaster of the IEEE Women in Engineering (WIE) Affinity Group.",
+    image: ieeeExecutive,
   },
 ];
 
@@ -115,7 +116,7 @@ const Certificates = () => {
 
         <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
           {certificates.map((cert, i) => (
-            <Reveal key={cert.id} delay={i % 3} className="card flex flex-col">
+            <Reveal key={cert.id} delay={i % 3} className="card flex flex-col md:max-lg:last:odd:col-span-2">
               <div className="flex items-start justify-between gap-4">
                 <Award size={24} style={{ color: "var(--blue)", flexShrink: 0 }} />
                 <span className="text-[11px] tracking-[0.14em] uppercase font-semibold" style={{ color: "var(--muted)" }}>

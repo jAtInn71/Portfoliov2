@@ -61,7 +61,7 @@ const Navbar = () => {
           </span>
         </a>
 
-        <ul className="hidden md:flex items-center gap-6 lg:gap-8 list-none m-0 p-0">
+        <ul className="hidden lg:flex items-center gap-8 list-none m-0 p-0">
           {items.map(({ id, label }) => (
             <li key={id}>
               <a
@@ -82,7 +82,7 @@ const Navbar = () => {
         <div className="flex items-center gap-3">
           <ThemeToggle />
           <button
-            className="md:hidden p-2"
+            className="lg:hidden p-2"
             aria-label={open ? "Close menu" : "Open menu"}
             aria-expanded={open}
             onClick={() => setOpen(!open)}
@@ -94,7 +94,7 @@ const Navbar = () => {
       </div>
 
       {open && (
-        <ul className="md:hidden list-none m-0 px-6 pb-6 pt-2 flex flex-col gap-1">
+        <ul className="lg:hidden list-none m-0 px-6 pb-6 pt-2 flex flex-col gap-1">
           {items.map(({ id, label }) => (
             <li key={id}>
               <a
