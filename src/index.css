@@ -156,6 +156,36 @@ dialog::backdrop {
 @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
 @keyframes blinkbar { 0%,100% { opacity: 1; } 50% { opacity: .2; } }
 
+/* 3D tech stack (skills). Slabs lift apart on hover. */
+.stack-scene { --slab: 200px; --thick: 32px; --gap: 14px; position: relative; width: 300px; height: 330px; }
+.stack {
+  position: absolute; left: 50%; top: 53%; width: var(--slab); height: var(--slab);
+  margin: calc(var(--slab) / -2) 0 0 calc(var(--slab) / -2); transform-style: preserve-3d;
+  transform: rotateX(60deg) rotateZ(-40deg); animation: stack-sway 9s ease-in-out infinite;
+}
+.slab {
+  position: absolute; inset: 0; transform-style: preserve-3d; transition: transform .5s ease;
+  transform: translateZ(calc((var(--level) - 1) * (var(--thick) + var(--gap))));
+  background: color-mix(in srgb, var(--blue) calc(30% + var(--level) * 14%), var(--bg-2));
+  border: 1px solid color-mix(in srgb, var(--blue) 60%, #fff);
+}
+.stack-scene:hover { --gap: 26px; }
+.slab-side { position: absolute; box-sizing: border-box; border: 1px solid color-mix(in srgb, var(--blue) 60%, #fff); }
+.slab-front {
+  left: -1px; right: -1px; top: 100%; height: var(--thick); transform-origin: top; transform: rotateX(-90deg);
+  display: flex; align-items: center; justify-content: space-between; padding: 0 10px;
+  background: #1a3fb0; color: #fff; font-size: 13px; line-height: 1;
+}
+.slab-left {
+  top: -1px; bottom: -1px; right: 100%; width: var(--thick); transform-origin: right; transform: rotateY(-90deg);
+  background: #0f276f;
+}
+
+@keyframes stack-sway {
+  0%, 100% { transform: rotateX(60deg) rotateZ(-46deg); }
+  50% { transform: rotateX(60deg) rotateZ(-26deg); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; transition: none; }
