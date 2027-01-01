@@ -132,7 +132,8 @@ a { color: inherit; text-decoration: none; }
 .field::placeholder { color: #7b8190; }
 .field:focus { outline: none; border-color: var(--blue); }
 
-dialog.cert-dialog {
+dialog.cert-dialog,
+dialog.project-dialog {
   margin: auto;
   padding: 0;
   width: min(92vw, 880px);
@@ -140,6 +141,10 @@ dialog.cert-dialog {
   background: var(--bg-2);
   color: var(--text);
   border: 1px solid var(--line);
+}
+
+dialog.project-dialog {
+  width: min(94vw, 1160px);
 }
 
 dialog:modal {
